@@ -53,10 +53,10 @@ I also have a strong background in Artificial Intelligence, with a focus on Comp
 
 ---
 
-## 🌐 Languages
+## Languages
 
 - **Spanish**: Native speaker
-- **English**: B2 level — currently improving spoken fluency
+- **English:** Upper-Intermediate (B2)
 
 ---
 
