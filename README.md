@@ -1,7 +1,10 @@
 # 👋 Hi, I'm Francisco Jesús Montero Martínez
 
-**Software Engineer · AI & Data Developer**  
-I design clean, modular, and production-ready software systems, with a strong focus on deep learning and language technologies.
+**Software Engineer · Java & Backend Development · AI & Machine Learning**
+
+Software Engineer with over 3 years of professional experience building backend applications and distributed systems. My main focus is Java development, Spring Boot, microservices and software architecture. I'm particularly interested in writing maintainable, scalable software using principles such as Clean Code, SOLID and Domain-Driven Design.
+
+I also have a strong background in Artificial Intelligence, with a focus on Computer Vision (CNNs) and Natural Language Processing (NLP). I have also worked on LLM-based applications and AI agents.
 
 ---
 
