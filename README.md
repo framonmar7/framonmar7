@@ -60,9 +60,9 @@ I also have a strong background in Artificial Intelligence, with a focus on Comp
 
 ---
 
-## 📫 Contact
+## Contact
 
-- Website: [framonmar7.dev](https://framonmar7.dev)
+- Website: [franciscomontero.dev](https://franciscomontero.dev)
 - Email: framonmar7@gmail.com
 - LinkedIn: [linkedin.com/in/framonmar7](https://www.linkedin.com/in/framonmar7/)
 
